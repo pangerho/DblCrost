@@ -8,7 +8,7 @@ import { createClient } from '@supabase/supabase-js';
 // (Full step-by-step instructions, including the one-time database setup,
 // are in README.md at the root of this project.)
 // ---------------------------------------------------------------------------
-const SUPABASE_URL = https://yvzoeatjikanhpwquovx.supabase.co;
-const SUPABASE_ANON_KEY = https://yvzoeatjikanhpwquovx.supabase.co/rest/v1/;
+const SUPABASE_URL = 'https://yvzoeatjikanhpwquovx.supabase.co;'
+const SUPABASE_ANON_KEY = 'https://yvzoeatjikanhpwquovx.supabase.co/rest/v1/;'
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
