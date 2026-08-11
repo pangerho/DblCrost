@@ -9,6 +9,6 @@ import { createClient } from '@supabase/supabase-js';
 // are in README.md at the root of this project.)
 // ---------------------------------------------------------------------------
 const SUPABASE_URL = 'https://yvzoeatjikanhpwquovx.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGci...(the long JWT-style key)...';
+const SUPABASE_ANON_KEY = 'sb_publishable_QSz3-GJKbhml3QKZjIoTaQ_uDbmBT6R';
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
